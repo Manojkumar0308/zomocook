@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "610392481114",
+    "project_id": "zomo-cook-49020",
+    "storage_bucket": "zomo-cook-49020.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:610392481114:android:648dcb01381c5517422763",
+        "android_client_info": {
+          "package_name": "com.duplex.zomocook_user"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6CPY-jqZ_CVgi_VXXm3Agg1zESkp69O0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

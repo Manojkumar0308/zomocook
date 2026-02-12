@@ -1,0 +1,39 @@
+class AppImages {
+  static String logo = 'assets/images/logo.png';
+  static String otp = 'assets/images/otp.png';
+  static String id = 'assets/images/id.png';
+  static String experience = 'assets/images/experience.png';
+  static String certificate = 'assets/images/certificate.png';
+  static String bell = 'assets/images/bell.png';
+  static String support = 'assets/images/support.png';
+  static String exit = 'assets/svg/logout.svg';
+  static String pvc = 'assets/images/pvc.png';
+  static String review = 'assets/images/review.png';
+  static String terms = 'assets/images/terms.png';
+  static String edit = 'assets/images/edit.png';
+  static String bBob = 'assets/images/b_job.png';
+  static String myAppli = 'assets/images/my_appli.png';
+  static String location = 'assets/images/location.png';
+  static String checked = 'assets/images/checked.png';
+  static String calendar = 'assets/images/calendar.png';
+  static String clock = 'assets/images/clock.png';
+  static String ruppe = 'assets/images/ruppe.png';
+  static String expe = 'assets/images/expe.png';
+  static String jobOpen = 'assets/images/job_open.png';
+  static String noNotification = 'assets/images/notifications.png';
+  static String hotel = 'assets/images/hotel.png';
+  static String money = 'assets/images/money.png';
+  static String love = 'assets/images/love.png';
+  static String noImage = 'assets/images/no_image.png';
+  static String hotelIcon = 'assets/images/hotel_icon.png';
+  static String guests = 'assets/images/guests.png';
+  static String accomDation = 'assets/images/food_accom.png';
+  static String jobIcon = 'assets/images/job_icon.png';
+  static String lastDate = 'assets/images/last_date.png';
+  static String locAdd = 'assets/images/location_add.png';
+  static String dinnerPlate = 'assets/images/dinner_plate.png';
+  static String onBoard1 = 'assets/images/onboard_1.webp';
+  static String onBoard2 = 'assets/images/onboard_2.webp';
+  static String onBoard3 = 'assets/images/onboard_3.webp';
+
+}

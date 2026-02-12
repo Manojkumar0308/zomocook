@@ -1,0 +1,271 @@
+import 'package:flutter/material.dart';
+import 'package:zomocook_user/components/my_app_bar.dart';
+import 'package:zomocook_user/components/recent_job_component.dart'
+    show RecentJobComponent;
+import 'package:zomocook_user/utils/dimension.dart';
+
+class ViewRecentJobOpening extends StatelessWidget {
+  const ViewRecentJobOpening({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final job = [
+      {
+        "job_title": "South Indian Chef",
+        "company": "Flavour Haven",
+        "job_type": "Full Time",
+        "location": "Chennai, Tamil Nadu",
+        "salary": "₹28,000 - ₹32,000/month",
+        "posted": "1 day ago",
+      },
+      {
+        "job_title": "Head Chef – North Indian Cuisine",
+        "company": "Royal Taste Kitchen",
+        "job_type": "Full Time",
+        "location": "Delhi, India",
+        "salary": "₹35,000 - ₹45,000/month",
+        "posted": "3 days ago",
+      },
+      {
+        "job_title": "Continental Chef",
+        "company": "Urban Bistro",
+        "job_type": "Full Time",
+        "location": "Mumbai, Maharashtra",
+        "salary": "₹30,000 - ₹38,000/month",
+        "posted": "2 days ago",
+      },
+      {
+        "job_title": "Chinese Cook",
+        "company": "Wok Master",
+        "job_type": "Full Time",
+        "location": "Hyderabad, Telangana",
+        "salary": "₹22,000 - ₹28,000/month",
+        "posted": "5 days ago",
+      },
+      {
+        "job_title": "Bakery Chef",
+        "company": "Sweet Crumbs Bakery",
+        "job_type": "Full Time",
+        "location": "Pune, Maharashtra",
+        "salary": "₹20,000 - ₹26,000/month",
+        "posted": "1 day ago",
+      },
+      {
+        "job_title": "Tandoor Specialist",
+        "company": "Spice House",
+        "job_type": "Full Time",
+        "location": "Jaipur, Rajasthan",
+        "salary": "₹25,000 - ₹33,000/month",
+        "posted": "4 days ago",
+      },
+      {
+        "job_title": "Assistant Cook",
+        "company": "Food Point Café",
+        "job_type": "Full Time",
+        "location": "Kolkata, West Bengal",
+        "salary": "₹15,000 - ₹18,000/month",
+        "posted": "2 days ago",
+      },
+      {
+        "job_title": "Multi-Cuisine Chef",
+        "company": "Taste Junction",
+        "job_type": "Full Time",
+        "location": "Bangalore, Karnataka",
+        "salary": "₹30,000 - ₹40,000/month",
+        "posted": "6 days ago",
+      },
+      {
+        "job_title": "Junior Chef",
+        "company": "Fresh Bite Restaurant",
+        "job_type": "Full Time",
+        "location": "Ahmedabad, Gujarat",
+        "salary": "₹18,000 - ₹22,000/month",
+        "posted": "3 days ago",
+      },
+      {
+        "job_title": "Hotel Cook",
+        "company": "Golden Leaf Hotel",
+        "job_type": "Full Time",
+        "location": "Coimbatore, Tamil Nadu",
+        "salary": "₹20,000 - ₹27,000/month",
+        "posted": "4 days ago",
+      },
+      {
+        "job_title": "Catering Chef",
+        "company": "City Catering Services",
+        "job_type": "Full Time",
+        "location": "Delhi, India",
+        "salary": "₹32,000 - ₹42,000/month",
+        "posted": "2 days ago",
+      },
+      {
+        "job_title": "Pizza Chef",
+        "company": "Italiano Pizzeria",
+        "job_type": "Full Time",
+        "location": "Mumbai, Maharashtra",
+        "salary": "₹22,000 - ₹30,000/month",
+        "posted": "1 day ago",
+      },
+      {
+        "job_title": "Seafood Cook",
+        "company": "Coastal Treat",
+        "job_type": "Full Time",
+        "location": "Kochi, Kerala",
+        "salary": "₹25,000 - ₹35,000/month",
+        "posted": "4 days ago",
+      },
+      {
+        "job_title": "Roti & Paratha Maker",
+        "company": "Dhaba Junction",
+        "job_type": "Full Time",
+        "location": "Nagpur, Maharashtra",
+        "salary": "₹18,000 - ₹24,000/month",
+        "posted": "1 day ago",
+      },
+      {
+        "job_title": "Café Chef",
+        "company": "Brew & Bite Cafe",
+        "job_type": "Full Time",
+        "location": "Chandigarh, India",
+        "salary": "₹20,000 - ₹28,000/month",
+        "posted": "5 days ago",
+      },
+      {
+        "job_title": "Grill Chef",
+        "company": "Smoke House Grill",
+        "job_type": "Full Time",
+        "location": "Bangalore, Karnataka",
+        "salary": "₹28,000 - ₹36,000/month",
+        "posted": "2 days ago",
+      },
+      {
+        "job_title": "South Indian Cook",
+        "company": "Breakfast Factory",
+        "job_type": "Full Time",
+        "location": "Mysore, Karnataka",
+        "salary": "₹20,000 - ₹26,000/month",
+        "posted": "6 days ago",
+      },
+      {
+        "job_title": "Food Prep Assistant",
+        "company": "Urban Eats",
+        "job_type": "Full Time",
+        "location": "Noida, Uttar Pradesh",
+        "salary": "₹14,000 - ₹18,000/month",
+        "posted": "3 days ago",
+      },
+      {
+        "job_title": "Mess Cook",
+        "company": "Campus Food Services",
+        "job_type": "Full Time",
+        "location": "Patna, Bihar",
+        "salary": "₹16,000 - ₹20,000/month",
+        "posted": "5 days ago",
+      },
+      {
+        "job_title": "Restaurant Chef",
+        "company": "The Spice Route",
+        "job_type": "Full Time",
+        "location": "Surat, Gujarat",
+        "salary": "₹25,000 - ₹32,000/month",
+        "posted": "4 days ago",
+      },
+      {
+        "job_title": "Live Counter Chef",
+        "company": "Food Carnival",
+        "job_type": "Full Time",
+        "location": "Mumbai, Maharashtra",
+        "salary": "₹24,000 - ₹30,000/month",
+        "posted": "2 days ago",
+      },
+      {
+        "job_title": "Commis Chef",
+        "company": "Hotel Blue Diamond",
+        "job_type": "Full Time",
+        "location": "Pune, Maharashtra",
+        "salary": "₹18,000 - ₹22,000/month",
+        "posted": "1 day ago",
+      },
+      {
+        "job_title": "North Indian Cook",
+        "company": "Punjabi Rasoi",
+        "job_type": "Full Time",
+        "location": "Amritsar, Punjab",
+        "salary": "₹20,000 - ₹28,000/month",
+        "posted": "3 days ago",
+      },
+      {
+        "job_title": "Kitchen Helper",
+        "company": "Taste of Home",
+        "job_type": "Full Time",
+        "location": "Lucknow, Uttar Pradesh",
+        "salary": "₹12,000 - ₹15,000/month",
+        "posted": "6 days ago",
+      },
+      {
+        "job_title": "Sweets & Namkeen Maker",
+        "company": "Shree Mithai",
+        "job_type": "Full Time",
+        "location": "Indore, Madhya Pradesh",
+        "salary": "₹22,000 - ₹30,000/month",
+        "posted": "2 days ago",
+      },
+      {
+        "job_title": "Hotel Chef",
+        "company": "Palm Tree Resorts",
+        "job_type": "Full Time",
+        "location": "Goa, India",
+        "salary": "₹28,000 - ₹40,000/month",
+        "posted": "5 days ago",
+      },
+      {
+        "job_title": "Veg & Non-Veg Cook",
+        "company": "Homely Kitchen",
+        "job_type": "Full Time",
+        "location": "Bhopal, Madhya Pradesh",
+        "salary": "₹18,000 - ₹25,000/month",
+        "posted": "4 days ago",
+      },
+      {
+        "job_title": "Dosa Master",
+        "company": "Udupi Grand",
+        "job_type": "Full Time",
+        "location": "Bangalore, Karnataka",
+        "salary": "₹20,000 - ₹28,000/month",
+        "posted": "2 days ago",
+      },
+      {
+        "job_title": "Buffet Chef",
+        "company": "Royal Banquets",
+        "job_type": "Full Time",
+        "location": "Hyderabad, Telangana",
+        "salary": "₹30,000 - ₹38,000/month",
+        "posted": "1 day ago",
+      },
+      {
+        "job_title": "Resort Cook",
+        "company": "Green Valley Resorts",
+        "job_type": "Full Time",
+        "location": "Ooty, Tamil Nadu",
+        "salary": "₹22,000 - ₹30,000/month",
+        "posted": "3 days ago",
+      },
+    ];
+
+    final height = MediaQuery.of(context).size.height;
+
+    return Scaffold(
+      appBar: MyAppBar(txt: 'Upcoming Jobs'),
+      body: SingleChildScrollView(
+        child: Padding(
+          padding: EdgeInsets.only(
+            left: hrScreenPad(context),
+            right: hrScreenPad(context),
+            top: height * 0.02,
+          ),
+          child: RecentJobComponent(),
+        ),
+      ),
+    );
+  }
+}
